@@ -1,0 +1,11 @@
+target/
+.mvn/
+!mvn-wrapper.jar
+nbproject/private/
+nbactions.xml
+nb-configuration.xml
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
